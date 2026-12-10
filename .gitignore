@@ -1,0 +1,17 @@
+# Visual Studio / SSMS
+.vs/
+*.suo
+*.user
+*.slnx
+*.vsidx
+slnx.sqlite
+
+# Tableau temporary files
+~*.twbr
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
