@@ -1,5 +1,7 @@
 # Glossy For Her — Cosmetics Store SQL Server & Tableau BI Analytics
 
+[![Tableau Public](https://img.shields.io/badge/Tableau%20Public-Live%20Dashboard-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/mahmoud.mohamed1313/viz/Glossy_For_her/P1_Executive)
+[![Portfolio Case Study](https://img.shields.io/badge/Portfolio-Case%20Study-0d9488?logo=googlechrome&logoColor=white)](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/glossy-for-her.html)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL%20%7C%20Star%20Schema-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-Interactive%20Workbook%20(.twbx)-E97627?logo=tableau&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-cosmetics__store-0078D4)
